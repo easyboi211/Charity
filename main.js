@@ -1,0 +1,1 @@
+window.confirm('This is a charity website do you want to continue');
